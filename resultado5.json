@@ -1,0 +1,47 @@
+[
+  {
+    "_id": {
+      "$oid": "69207e816529aeb4cb5e6a5d"
+    },
+    "nombre": "Girasol Miniatura",
+    "color": "Amarillo",
+    "fragancia": "Dulce",
+    "temporada": "Primavera"
+  },
+  {
+    "_id": {
+      "$oid": "69207e816529aeb4cb5e6a5b"
+    },
+    "nombre": "Girasol Doble",
+    "color": "Amarillo",
+    "fragancia": "Fuerte",
+    "temporada": "Primavera"
+  },
+  {
+    "_id": {
+      "$oid": "69207e816529aeb4cb5e6a5e"
+    },
+    "nombre": "Girasol de Campo",
+    "color": "Amarillo",
+    "fragancia": "Fresca",
+    "temporada": "Otoño"
+  },
+  {
+    "_id": {
+      "$oid": "69207e816529aeb4cb5e6a5c"
+    },
+    "nombre": "Girasol Gigante",
+    "color": "Amarillo",
+    "fragancia": "Suave",
+    "temporada": "Verano"
+  },
+  {
+    "_id": {
+      "$oid": "69207e816529aeb4cb5e6a58"
+    },
+    "nombre": "Girasol Blanco",
+    "color": "Blanco",
+    "fragancia": "Fresca",
+    "temporada": "Otoño"
+  }
+]
